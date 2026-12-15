@@ -1,0 +1,21 @@
+# Set to true to add assignees to pull requests
+addAssignees: false
+
+# Set to true to add reviewers to pull requests
+addReviewers: true
+
+# A list of reviewers to be added to pull requests (GitHub username)
+reviewers:
+  - Manny0147
+
+# Number of reviewers to assign (default: 0 means assign all)
+numberOfReviewers: 1
+
+# Set to true to add reviewers from different types of assignees (e.g., organizations)
+useReviewGroups: false
+
+# Optional: Skip assignments for specific keywords in the title
+skipKeywords:
+  - wip
+  - WIP
+  - draft
