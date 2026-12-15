@@ -1,0 +1,19 @@
+documentation:
+  - changed-files:
+      - any-glob-to-any-file: ['docs/**', '*.md', 'README.md']
+
+frontend:
+  - changed-files:
+      - any-glob-to-any-file: ['src/components/**', 'public/**', 'src/styles/**']
+
+backend:
+  - changed-files:
+      - any-glob-to-any-file: ['src/api/**', 'src/services/**', 'src/db/**', 'server/**']
+
+tests:
+  - changed-files:
+      - any-glob-to-any-file: ['**/*.test.*', '**/*.spec.*', 'tests/**']
+
+infra:
+  - changed-files:
+      - any-glob-to-any-file: ['.github/**', 'docker-compose.yml', 'Dockerfile', 'package.json']
